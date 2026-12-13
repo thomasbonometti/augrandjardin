@@ -125,7 +125,12 @@ function majEntete() {
   const r = resumePdt(catalogue);
   const statut = $('[data-statut]');
   const ouvert = r.ouvert && !fermeSite;
-  if (statut) statut.textContent = ouvert ? 'Commandes ouvertes' : 'Commandes fermées pour le moment';
+  if (statut) {
+    statut.textContent = ouvert ? 'Commandes ouvertes' : 'Commandes fermées pour le moment';
+    // Fermé : pêche et rouille, comme la barre du haut en mode fermé (Thomas, 13/12/2026).
+    statut.classList.toggle('chip-vif', ouvert);
+    statut.classList.toggle('chip-peche', !ouvert);
+  }
   // On ne réécrit l'en-tête que s'il a changé depuis la construction (sinon l'animation d'arrivée serait coupée).
   const memeTexte = (a: string, b: string) => a.replace(/\s+/g, ' ').trim() === b.replace(/\s+/g, ' ').trim();
   if (r.cartes.length) {

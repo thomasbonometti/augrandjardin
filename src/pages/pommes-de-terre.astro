@@ -41,7 +41,7 @@ const noteSaison = {
 >
   <section class="wrap hero">
     <div class="hero__texte">
-      <div data-anim="pop"><span class="chip chip-vif" data-statut>{ouvert ? 'Commandes ouvertes' : 'Commandes fermées pour le moment'}</span></div>
+      <div data-anim="pop"><span class:list={['chip', ouvert ? 'chip-vif' : 'chip-peche']} data-statut>{ouvert ? 'Commandes ouvertes' : 'Commandes fermées pour le moment'}</span></div>
       <h1 class="h1-page" data-titre data-anim="mots">{titre}</h1>
       <p class="lg muted" data-anim><span class="seulement-ordi">Cultivées à Lostroff. Choisissez vos variétés, Pierre prépare votre commande, puis vous choisissez le jour où vous passez la chercher à la ferme.</span><span class="seulement-mobile">Cultivées à Lostroff. Choisissez vos variétés, on vous prévient quand votre commande est prête.</span></p>
       <div class="prix" data-prix data-anim-groupe="pop">
