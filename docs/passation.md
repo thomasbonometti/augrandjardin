@@ -156,6 +156,13 @@ Autres documents :
   - **Agria, 04/11/2026** (Thomas : « Il y aura 1000 kg d'Agria : tu peux mettre à jour partout ? ») : « Stock (kg) » de l'Agria passé de 0 à 1 000 kg par Claude dans « Pommes de terre — stocks » (exception demandée par Thomas, comme le 01/11) ; filets de 7 et 15 kg déjà « En vente » à 11,20 € et 24 €, avec l'avis de Pierre du catalogue (« celle qui donne les meilleures frites »). Instantané `data/agj-catalogue.json` à jour (commit `f573df7`) : page Pommes de terre et accueil en ligne à « 6 variétés ». L'affichette ne cite pas les variétés : rien à changer. La publication du 17/11 (« Quelle pomme de terre pour quel plat ? », visuel `136:1030`, texte et pub Meta) et le texte de la pub du 3/11 citent encore 5 variétés : à compléter seulement avec l'accord de Thomas et de Pierre.
   - **Premières commandes, 03/11/2026** : 7 vraies commandes en ligne entre 19 h 17 et 21 h 39 (395,60 €, 236 kg), toutes depuis Facebook (publication et pub ont le même lien `?src=facebook`) ; stocks décomptés juste.
 
+- **Pause d'hiver, 12/12/2026 → 09/01/2027** (Pierre et Thomas, appel du 02/12) :
+  - Dernière vente le samedi 12/12, de 10 h à 15 h : « Horaire » de la ligne « Vente du samedi à la ferme » du Planning passé à « de 10h à 15h » le 07/12, remis à « de 10h à 12h30 » le 13/12.
+  - « Réglages du site » : « Fermé » coché et « Reprise le » au 9 janvier 2027 le 13/12 au matin, message de fermeture inchangé. Thomas l'a fait lui-même : la tâche programmée du 12/12 à 16 h a été bloquée au moment d'écrire dans Notion (comme celle du 07/12). Puis ce commit, pour relancer la construction.
+  - L'outil ferme les commandes en ligne jusqu'au 9 janvier. Les commandes en cours choisissent toujours leur samedi de retrait : créneaux ouverts les 9, 16, 23 et 30 janvier, 10h – 12h30 (« Pommes de terre — dates de retrait »). « Commandes de pommes de terre ouvertes » reste cochée.
+  - Réouverture : la publication de la semaine du 9 janvier (liste du jeudi 7) ou toute publication à partir du 9 rouvre le site. Mettre la liste à jour avant.
+  - Fiche Google : horaires exceptionnels proposés à Thomas le 07/12 (samedi 12/12 de 10:00 à 15:00, fermé les 19/12, 26/12 et 02/01), à saisir par lui dans la fiche.
+
 ## 3. Écarts avec la maquette (volontaires)
 
 - **Espace pro (lot 2).**
