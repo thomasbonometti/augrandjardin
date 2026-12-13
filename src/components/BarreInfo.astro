@@ -7,7 +7,7 @@ import { prochaineVente as v, fermeture, annonce } from '../lib/donnees.js';
 const sansDate = v ? `${v.jour.toLowerCase()}, ${v.heures}` : '';
 const libelle = v ? (v.aLaFerme ? 'Prochaine vente à la ferme' : `Prochaine vente, ${v.lieu}`) : '';
 ---
-<div class="barre-info" data-vente-fin={v?.finIso}>
+<div class:list={['barre-info', { 'barre-info--pause': fermeture }]} data-vente-fin={v?.finIso}>
   <div class="wrap">
     <div class="barre-info__vente">
       <span class="point point-clair" aria-hidden="true"></span>

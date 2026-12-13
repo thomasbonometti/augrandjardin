@@ -28,7 +28,7 @@ const sansDate = v ? v.jour : '';
   <div class="wrap">
     <div class="menu-mobile__liens">
       <a href={lienProduits.href} aria-current={courant('produits')}>
-        {lienProduits.label}<span class="chip chip-vif chip-petit">{fermeture ? 'En pause' : `${produits.length} produits`}</span>
+        {lienProduits.label}<span class:list={['chip chip-petit', fermeture ? 'chip-peche' : 'chip-vif']}>{fermeture ? 'En pause' : `${produits.length} produits`}</span>
       </a>
       {navigation.map((l) => (
         <a href={l.href} aria-current={courant(l.id)}>{l.label}<Icone nom="chevron" taille={20} /></a>
@@ -36,7 +36,7 @@ const sansDate = v ? v.jour : '';
     </div>
     {(v || fermeture) && (
       <div class="menu-mobile__vente">
-        <div class="surtitre"><span class="point" aria-hidden="true"></span><p class="eyebrow">{fermeture ? 'Ventes en pause' : 'Prochaine vente'}</p></div>
+        <div class="surtitre"><span class:list={['point', { 'point-pause': fermeture }]} aria-hidden="true"></span><p class="eyebrow">{fermeture ? 'Ventes en pause' : 'Prochaine vente'}</p></div>
         {fermeture
           ? <p class="quand">{fermeture.reprise ? <>Reprise le<br />{fermeture.repriseLong}</> : 'Reprise bientôt'}</p>
           : <p class="quand"><span data-vente-sans-date={sansDate}>{v.jourDate.replace(/^./, (c) => c.toUpperCase())}</span><br />{v.heures}</p>}

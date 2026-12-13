@@ -4,6 +4,7 @@ import BarreInfo from '../components/BarreInfo.astro';
 import Entete from '../components/Entete.astro';
 import PiedDePage from '../components/PiedDePage.astro';
 import { ferme } from '../data/ferme.js';
+import { fermeture } from '../lib/donnees.js';
 
 interface Props {
   titre: string;
@@ -33,7 +34,7 @@ const schemas = schema ? [].concat(schema) : [];
   <meta name="description" content={description} />
   <link rel="canonical" href={canonique} />
   {!indexable && <meta name="robots" content="noindex, nofollow" />}
-  <meta name="theme-color" content="#0c4b31" />
+  <meta name="theme-color" content={fermeture ? '#9a3f12' : '#0c4b31'} />
   <!-- Icônes : la feuille du logo (option B validée par Thomas le 28/10), voir le Figma « 🔎 SEO & partage ». -->
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

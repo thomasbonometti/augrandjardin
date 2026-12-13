@@ -145,6 +145,7 @@ h3, .h3 { font-size: 20px; line-height: 28px; letter-spacing: -0.02em; }
 /* ---------- Éléments ---------- */
 .point { width: 8px; height: 8px; border-radius: 4px; background: var(--vert-vif); flex: none; }
 .point-clair { background: var(--vert-clair); }
+.point-pause { background: var(--rouille); }
 .ligne { height: 1px; background: var(--ligne); width: 100%; }
 .surtitre { display: flex; gap: 10px; align-items: center; }
 
@@ -217,6 +218,9 @@ textarea.saisie { height: 96px; padding: 14px 16px; resize: vertical; line-heigh
 /* ---------- Barre d'info ---------- */
 /* Toujours visible : collée en haut, au-dessus de l'en-tête qui glisse dessous quand on descend (script dans Base.astro) */
 .barre-info { background: var(--vert-foret); color: var(--blanc); font-size: 14px; line-height: 20px; position: sticky; top: 0; z-index: 30; }
+/* Mode fermé (Thomas, 13/12/2026) : barre rouille, pour que personne ne vienne à la ferme pendant la pause. Blanc sur rouille : 6,8:1. */
+.barre-info--pause { background: var(--rouille); }
+.barre-info--pause .point { background: var(--peche); }
 .barre-info .wrap { height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .barre-info__vente { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .barre-info__vente p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

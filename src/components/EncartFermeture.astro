@@ -12,7 +12,7 @@ const reprise = fermeture?.reprise ? `Reprise le ${fermeture.repriseLong}` : 'Re
 ---
 {fermeture && (
   <div class="fermeture carte-sable" data-fermeture>
-    <span class="chip chip-vert fermeture__etat"><span class="point point-clair" aria-hidden="true"></span>Ventes en pause</span>
+    <span class="chip chip-peche fermeture__etat"><span class="point point-pause" aria-hidden="true"></span>Ventes en pause</span>
     <Titre class="fermeture__titre">{titre ?? reprise}</Titre>
     <p class="lg muted fermeture__texte">{texte ?? fermeture.message}</p>
     <div class="btns">
